@@ -96,7 +96,7 @@ def update_clock_json():
         print(f"[{now_str}] เกิดข้อผิดพลาด: {e}")
         return False
 if __name__ == "__main__":
-    print(f"เป้าหมายไฟล์: {JSON_FILE}")
+    print(f"p: {JSON_FILE}")
     update_clock_json()
 '''
 if __name__ == "__main__":
