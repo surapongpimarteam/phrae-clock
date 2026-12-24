@@ -1,0 +1,151 @@
+{
+  "name": "Modern Thai Clock - Phrae",
+  "version": 1,
+  "author": "Clockwise User",
+  "bgColor": 0,
+  "delay": 1000,
+  "setup": [
+    {
+      "type": "text",
+      "content": "T:",
+      "font": "",
+      "fgColor": 57083,
+      "bgColor": 0,
+      "x": 2,
+      "y": 12,
+      "id": "phrae_temp_label"
+    },
+    {
+      "type": "text",
+      "content": "29",
+      "font": "",
+      "fgColor": 63942,
+      "bgColor": 0,
+      "x": 14,
+      "y": 12,
+      "id": "phrae_temp_value"
+    },
+    {
+      "type": "text",
+      "content": "P:",
+      "font": "",
+      "fgColor": 57083,
+      "bgColor": 0,
+      "x": 34,
+      "y": 12,
+      "id": "phrae_pm25_label"
+    },
+    {
+      "type": "text",
+      "content": "11",
+      "font": "",
+      "fgColor": 64342,
+      "bgColor": 0,
+      "x": 46,
+      "y": 12,
+      "id": "phrae_pm25_value"
+    },
+    {
+      "type": "datetime",
+      "content": "D",
+      "font": "",
+      "fgColor": 64672,
+      "bgColor": 0,
+      "x": 22,
+      "y": 22,
+      "id": "weekday_top"
+    },
+    {
+      "type": "datetime",
+      "content": "d",
+      "font": "",
+      "fgColor": 64073,
+      "bgColor": 0,
+      "x": 9,
+      "y": 36,
+      "id": "date_day"
+    },
+    {
+      "type": "text",
+      "content": ".",
+      "font": "",
+      "fgColor": 38066,
+      "bgColor": 0,
+      "x": 22,
+      "y": 36,
+      "id": "date_dot_1"
+    },
+    {
+      "type": "datetime",
+      "content": "m",
+      "font": "",
+      "fgColor": 20204,
+      "bgColor": 0,
+      "x": 27,
+      "y": 36,
+      "id": "date_month"
+    },
+    {
+      "type": "datetime",
+      "content": "y",
+      "font": "",
+      "fgColor": 19647,
+      "bgColor": 0,
+      "x": 42,
+      "y": 36,
+      "id": "date_year"
+    },
+    {
+      "type": "datetime",
+      "content": "H",
+      "font": "",
+      "fgColor": 64737,
+      "bgColor": 0,
+      "x": 8,
+      "y": 50,
+      "id": "time_hour"
+    },
+    {
+      "type": "text",
+      "content": ":",
+      "font": "",
+      "fgColor": 35953,
+      "bgColor": 0,
+      "x": 21,
+      "y": 50,
+      "id": "sep_1"
+    },
+    {
+      "type": "datetime",
+      "content": "i",
+      "font": "",
+      "fgColor": 65312,
+      "bgColor": 0,
+      "x": 26,
+      "y": 50,
+      "id": "time_min"
+    },
+    {
+      "type": "text",
+      "content": ":",
+      "font": "",
+      "fgColor": 35953,
+      "bgColor": 0,
+      "x": 39,
+      "y": 50,
+      "id": "sep_2"
+    },
+    {
+      "type": "datetime",
+      "content": "s",
+      "font": "",
+      "fgColor": 1855,
+      "bgColor": 0,
+      "x": 44,
+      "y": 50,
+      "id": "time_sec"
+    }
+  ],
+  "sprites": [],
+  "loop": []
+}
