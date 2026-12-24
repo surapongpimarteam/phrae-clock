@@ -100,7 +100,7 @@ if __name__ == "__main__":
     update_clock_json()
 '''
 if __name__ == "__main__":
-    print(f"เป้าหมายไฟล์: {JSON_FILE}")
+    print(f"modern-thai-clock-v4: {JSON_FILE}")
     print(f"เริ่มอัปเดตอัตโนมัติทุก {UPDATE_INTERVAL_SECONDS // 60} นาที (กด Ctrl+C เพื่อหยุด)")
     while True:
         update_clock_json()
