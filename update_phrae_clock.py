@@ -95,10 +95,14 @@ def update_clock_json():
     except Exception as e:
         print(f"[{now_str}] เกิดข้อผิดพลาด: {e}")
         return False
-
+if __name__ == "__main__":
+    print(f"เป้าหมายไฟล์: {JSON_FILE}")
+    update_clock_json()
+'''
 if __name__ == "__main__":
     print(f"เป้าหมายไฟล์: {JSON_FILE}")
     print(f"เริ่มอัปเดตอัตโนมัติทุก {UPDATE_INTERVAL_SECONDS // 60} นาที (กด Ctrl+C เพื่อหยุด)")
     while True:
         update_clock_json()
         time.sleep(UPDATE_INTERVAL_SECONDS)
+'''
