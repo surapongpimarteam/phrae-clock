@@ -1,0 +1,32 @@
+name: Update Phrae Clock Data
+
+on:
+  schedule:
+    - cron: '*/30 * * * *' # รันอัตโนมัติทุก 30 นาที
+  workflow_dispatch:       # กดรันทดสอบเองได้
+
+permissions:
+  contents: write          # อนุญาตให้บันทึกไฟล์ json ทับของเดิม
+
+jobs:
+  update-clock:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run update script
+        run: python update_phrae_clock.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add modern-thai-clock-v4.json
+          git diff --staged --quiet || git commit -m "Auto update Temp & PM2.5"
+          git push
