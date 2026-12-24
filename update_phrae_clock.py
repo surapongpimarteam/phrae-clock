@@ -7,7 +7,8 @@ from datetime import datetime
 
 # ตำแหน่งไฟล์: อยู่ในโฟลเดอร์เดียวกับสคริปต์นี้
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-JSON_FILE = os.path.join(SCRIPT_DIR, "modern-thai-clock-v4.json")
+#JSON_FILE = os.path.join(SCRIPT_DIR, "modern-thai-clock-v4.json")
+JSON_FILE = os.path.join(SCRIPT_DIR, "p.json")
 
 # พิกัดจังหวัดแพร่ (อ.เมืองแพร่)
 LATITUDE = 18.1446
